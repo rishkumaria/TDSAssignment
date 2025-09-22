@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "qlsvLQh532yCpLZkcn9jhJOf8m+HF41dpSelGRjhgX8=",
+  "Source": "CarPark.Api",
+  "BasePath": "_content/CarPark.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
